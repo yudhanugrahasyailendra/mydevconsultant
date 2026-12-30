@@ -40,7 +40,7 @@ export default function ContactForm() {
 
       setStatus({
         type: 'success',
-        message: 'Pesan Anda berhasil dikirim! Tim MyDEV akan segera menghubungi Anda.',
+        message: 'Pesan Anda berhasil dikirim! Kami akan segera meninjau dan membalas pada jam kerja.',
       })
       form.reset()
     } catch (err) {

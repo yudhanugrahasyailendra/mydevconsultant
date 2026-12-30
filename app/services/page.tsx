@@ -16,8 +16,8 @@ export default function Services() {
       <div className="page-header">
         <div className="wrap">
           <div className="eyebrow">LAYANAN KAMI</div>
-          <h1>Satu tim, semua kebutuhan web Anda</h1>
-          <p>Mulai dari halaman promosi sederhana sampai sistem custom—dikerjakan langsung oleh tim kami, tanpa lempar-lempar ke banyak vendor.</p>
+          <h1>Satu mitra kerja untuk semua kebutuhan web Anda</h1>
+          <p>Mulai dari halaman promosi sederhana sampai sistem custom—dikerjakan langsung dari analisis sistem, desain, hingga peluncuran.</p>
         </div>
       </div>
 
@@ -27,17 +27,17 @@ export default function Services() {
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg></div>
               <h3>Landing Page</h3>
-              <p>Satu halaman fokus untuk kampanye, produk, atau personal branding. Cepat tayang, cepat konversi.</p>
+              <p>Satu halaman fokus untuk kampanye, produk, atau profil personal. Struktur ringkas, rapi, dan responsif di berbagai layar.</p>
             </div>
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 21V9l8-6 8 6v12h-5v-7H9v7H4z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg></div>
               <h3>Company Profile</h3>
-              <p>Website resmi bisnis Anda—profil, layanan, portofolio, dan kontak—yang meyakinkan calon klien.</p>
+              <p>Website resmi bisnis atau instansi Anda—profil, layanan, portofolio, dan kontak—yang jelas dan mudah diakses.</p>
             </div>
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18l-2 12H5L3 6z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /><circle cx="9" cy="21" r="1" fill="currentColor" /><circle cx="17" cy="21" r="1" fill="currentColor" /></svg></div>
               <h3>Toko Online</h3>
-              <p>Sistem jual-beli lengkap dengan katalog, keranjang, dan pembayaran—siap terima pesanan 24 jam.</p>
+              <p>Sistem jual-beli dengan katalog produk, keranjang, dan alur pemesanan yang terhubung ke WhatsApp atau payment gateway.</p>
             </div>
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 9l-5 5 5 5M16 9l5 5-5 5M13 3L9 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></div>
@@ -47,12 +47,12 @@ export default function Services() {
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" strokeWidth="2" /><path d="M8 12h8M8 8h8M8 16h5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></div>
               <h3>Redesign & UI/UX</h3>
-              <p>Website lama terasa kaku? Kami rombak tampilan dan alurnya tanpa mengganggu isi yang sudah jalan.</p>
+              <p>Website lama terasa kaku? Kami perbarui tampilan dan alurnya tanpa mengganggu isi yang sudah berjalan.</p>
             </div>
             <div className="svc-card">
               <div className="svc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></div>
               <h3>Maintenance & SEO</h3>
-              <p>Website tetap aman, cepat, dan mudah ditemukan di Google—kami yang pantau, Anda fokus bisnis.</p>
+              <p>Pemeliharaan rutin, pembaruan keamanan, serta optimasi struktur halaman untuk kecepatan akses dan SEO dasar.</p>
             </div>
           </div>
         </div>
@@ -79,17 +79,17 @@ export default function Services() {
             <div className="log-item">
               <div className="log-hash">Tahap 03 • Pengerjaan & Integrasi</div>
               <h3>Development & Integrasi Sistem</h3>
-              <p>Desain yang disetujui kami ubah jadi website yang berfungsi—cepat, rapi, aman, dan mobile-friendly.</p>
+              <p>Desain yang disetujui diwujudkan menjadi website yang berfungsi—dioptimalkan untuk kecepatan akses, keamanan dasar, dan tampilan responsif di berbagai perangkat.</p>
             </div>
             <div className="log-item">
               <div className="log-hash">Tahap 04 • Uji Coba Kualitas</div>
               <h3>Quality Assurance & Review Klien</h3>
-              <p>Dicek di berbagai perangkat dan browser, lalu disempurnakan sesuai masukan Anda sampai benar-benar pas.</p>
+              <p>Diperiksa di berbagai perangkat dan browser, lalu disempurnakan sesuai masukan dan revisi yang disepakati.</p>
             </div>
             <div className="log-item">
               <div className="log-hash">Tahap 05 • Go-Live & Garansi</div>
               <h3>Peluncuran & Pendampingan</h3>
-              <p>Website naik ke domain resmi Anda, plus pendampingan pasca-launch agar langsung siap digunakan.</p>
+              <p>Website naik ke domain resmi Anda, disertai panduan pengelolaan, pendampingan pasca-peluncuran, dan garansi perbaikan bug 30 hari.</p>
             </div>
           </div>
         </div>
@@ -99,7 +99,7 @@ export default function Services() {
         <div className="cta-band">
           <div className="eyebrow" style={{ justifyContent: "center" }}>SIAP MEMULAI?</div>
           <h2>Ceritakan kebutuhan website Anda</h2>
-          <p>Konsultasi awal gratis, tanpa komitmen. Kami balas lewat WhatsApp dalam hitungan menit.</p>
+          <p>Konsultasi awal gratis, tanpa komitmen. Pesan Anda akan dibalas pada jam kerja (Senin–Sabtu).</p>
           <div className="hero-ctas">
             <Link href="/contact" className="btn btn-primary">Hubungi Kami →</Link>
           </div>

@@ -24,19 +24,19 @@ export default function Portofolio() {
 
       <div className="trust">
         <div className="wrap">
-          <div className="trust-item"><div className="num">50+</div><div className="lbl">website sudah diluncurkan</div></div>
-          <div className="trust-item"><div className="num">4.9/5</div><div className="lbl">rata-rata rating klien</div></div>
-          <div className="trust-item"><div className="num">3–14</div><div className="lbl">hari waktu pengerjaan</div></div>
-          <div className="trust-item"><div className="num">100%</div><div className="lbl">hak milik penuh & aset digital</div></div>
+          <div className="trust-item"><div className="num">±4 Tahun</div><div className="lbl">pengalaman fullstack &amp; system analyst</div></div>
+          <div className="trust-item"><div className="num">30 Hari</div><div className="lbl">garansi perbaikan bug pasca-rilis</div></div>
+          <div className="trust-item"><div className="num">5 Tahap</div><div className="lbl">alur kerja terstruktur &amp; transparan</div></div>
+          <div className="trust-item"><div className="num">Penuh</div><div className="lbl">hak milik domain, hosting &amp; aset klien</div></div>
         </div>
       </div>
 
       <section>
         <div className="wrap">
           <div className="section-head">
-            <div className="eyebrow">PROYEK TERBARU</div>
-            <h2>Enam contoh pekerjaan kami</h2>
-            <p>Tampilan mockup untuk gambaran gaya visual dan jenis proyek yang bisa kami kerjakan.</p>
+            <div className="eyebrow">PORTOFOLIO PROYEK</div>
+            <h2>Proyek yang telah dikerjakan</h2>
+            <p>Daftar website yang sudah dibangun beserta fokus pengerjaan pada masing-masing proyek.</p>
           </div>
           <div className="port-grid">
             <div className="port-card">
@@ -47,29 +47,41 @@ export default function Portofolio() {
               <div className="port-info">
                 <div className="tag">COMPANY PROFILE</div>
                 <h3>Center Coconut</h3>
-                <p>Website company profile dan katalog produk untuk Center Coconut.</p>
+                <p>Membangun website company profile dan katalog produk kopra putih Toraja dengan tampilan responsif serta pengelolaan konten melalui CMS.</p>
+                <div className="tech-stack" style={{ marginBottom: 0 }}>
+                  <span className="tech-badge">WordPress</span>
+                  <span className="tech-badge">MySQL</span>
+                </div>
               </div>
             </div>
             <div className="port-card">
               <div className="port-thumb" style={{ background: "linear-gradient(135deg,#0D1117,#3D444D)" }}>
                 <div className="browser-dots"><span></span><span></span><span></span></div>
-                <Image src="/images/portofolio/MAN Bindu.jpg" alt="MAN Bindu" fill style={{ objectFit: 'cover', objectPosition: 'top' }} />
+                <Image src="/images/portofolio/MAN Bindu.jpg" alt="Madrasah Aliyah Bindu" fill style={{ objectFit: 'cover', objectPosition: 'top' }} />
               </div>
               <div className="port-info">
                 <div className="tag">WEBSITE SEKOLAH</div>
-                <h3>MAN Bindu</h3>
-                <p>Website resmi instansi pendidikan MAN Bindu dengan sistem informasi sekolah.</p>
+                <h3>Madrasah Aliyah Bindu</h3>
+                <p>Membangun website profil sekolah berbasis WordPress mencakup halaman profil, informasi akademik, kegiatan, dan fasilitas sekolah.</p>
+                <div className="tech-stack" style={{ marginBottom: 0 }}>
+                  <span className="tech-badge">WordPress</span>
+                  <span className="tech-badge">MySQL</span>
+                </div>
               </div>
             </div>
             <div className="port-card">
               <div className="port-thumb" style={{ background: "linear-gradient(135deg,#9ECE6A,#1E7FB8)" }}>
                 <div className="browser-dots"><span></span><span></span><span></span></div>
-                <Image src="/images/portofolio/SMPN 1 Tinggimoncong.jpg" alt="SMPN 1 Tinggimoncong" fill style={{ objectFit: 'cover', objectPosition: 'top' }} />
+                <Image src="/images/portofolio/SMPN 1 Tinggimoncong.jpg" alt="SMP Negeri 1 Tinggimocong" fill style={{ objectFit: 'cover', objectPosition: 'top' }} />
               </div>
               <div className="port-info">
                 <div className="tag">WEBSITE SEKOLAH</div>
-                <h3>SMPN 1 Tinggimoncong</h3>
-                <p>Platform informasi dan portal sekolah untuk SMPN 1 Tinggimoncong.</p>
+                <h3>SMP Negeri 1 Tinggimocong</h3>
+                <p>Membangun website profil sekolah dengan struktur informasi akademik, berita kegiatan, profil fasilitas, dan penyesuaian tampilan mobile.</p>
+                <div className="tech-stack" style={{ marginBottom: 0 }}>
+                  <span className="tech-badge">WordPress</span>
+                  <span className="tech-badge">MySQL</span>
+                </div>
               </div>
             </div>
             <div className="port-card">
@@ -80,7 +92,7 @@ export default function Portofolio() {
               <div className="port-info">
                 <div className="tag">COMPANY PROFILE</div>
                 <h3>ME Record Studio</h3>
-                <p>Website resmi untuk ME Record Studio dengan katalog layanan dan portfolio musik.</p>
+                <p>Membangun website profil studio dengan penyusunan halaman layanan, daftar karya audio/musik, dan alur kontak pemesanan.</p>
               </div>
             </div>
             <div className="port-card">
@@ -91,7 +103,7 @@ export default function Portofolio() {
               <div className="port-info">
                 <div className="tag">PORTAL WISATA</div>
                 <h3>Wisata Malino</h3>
-                <p>Portal informasi pariwisata untuk destinasi Wisata Malino, lengkap dengan direktori tempat wisata.</p>
+                <p>Membangun portal informasi pariwisata untuk destinasi Malino yang memuat direktori lokasi wisata dan panduan informasi pengunjung.</p>
               </div>
             </div>
           </div>

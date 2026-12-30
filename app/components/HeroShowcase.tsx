@@ -8,32 +8,38 @@ export default function HeroShowcase() {
   const tabData = {
     company: {
       tag: "Company Profile",
-      title: "Solusi Digital Terpercaya untuk Perusahaan Anda",
-      desc: "Menghadirkan citra profesional dengan kredibilitas tinggi dan desain modern.",
-      stat1: "99.8%",
-      stat1Label: "Uptime Sistem",
-      stat2: "0.4s",
-      stat2Label: "Kecepatan Akses",
+      title: "Tampilan Profesional untuk Bisnis & Instansi Anda",
+      desc: "Menampilkan profil usaha, layanan, portofolio, dan kontak secara rapi di desktop maupun HP.",
+      stat1: "Responsif",
+      stat1Label: "Desktop & Mobile",
+      stat2: "SEO Dasar",
+      stat2Label: "Struktur Halaman Rapi",
+      stat3: "CMS / Admin",
+      stat3Label: "Konten Mudah Diubah",
       color: "#1E7FB8",
     },
     store: {
       tag: "E-Commerce & Toko",
-      title: "Toko Online Otomatis Siap Terima Order 24 Jam",
-      desc: "Katalog interaktif, checkout instan via WhatsApp dan payment gateway.",
-      stat1: "+180%",
-      stat1Label: "Pertumbuhan Order",
-      stat2: "100%",
-      stat2Label: "Order Terintegrasi",
+      title: "Katalog Produk & Pemesanan Online Terstruktur",
+      desc: "Katalog produk, rincian harga yang jelas, dan alur checkout via WhatsApp atau payment gateway.",
+      stat1: "Katalog",
+      stat1Label: "Produk & Kategori",
+      stat2: "Checkout",
+      stat2Label: "WhatsApp / Payment",
+      stat3: "Terstruktur",
+      stat3Label: "Alur Pesanan Jelas",
       color: "#10B981",
     },
     custom: {
       tag: "Web App & Dashboard",
-      title: "Sistem Manajemen & Dashboard Khusus Bisnis",
-      desc: "Otomasi operasional dengan alur kerja yang dirancang khusus sesuai kebutuhan.",
-      stat1: "3.5x",
-      stat1Label: "Efisiensi Kerja",
-      stat2: "Aman",
-      stat2Label: "Enkripsi Data",
+      title: "Sistem Manajemen & Dashboard Sesuai Alur Kerja",
+      desc: "Aplikasi web custom yang dirancang untuk kebutuhan operasional, pengelolaan data, dan pelaporan.",
+      stat1: "Custom",
+      stat1Label: "Sesuai Alur Bisnis",
+      stat2: "Terstruktur",
+      stat2Label: "Database & Hak Akses",
+      stat3: "Terukur",
+      stat3Label: "Siap Dikembangkan",
       color: "#6366F1",
     },
   };
@@ -56,11 +62,11 @@ export default function HeroShowcase() {
               <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
-            <span>https://klien-mydev.id</span>
+            <span>https://contoh-tampilan.id</span>
           </div>
           <div className="browser-status">
             <span className="live-dot"></span>
-            <span className="live-text">Live Preview</span>
+            <span className="live-text">Pratinjau</span>
           </div>
         </div>
 
@@ -70,7 +76,7 @@ export default function HeroShowcase() {
           <div className="mock-nav">
             <div className="mock-brand">
               <span className="mock-logo"></span>
-              <span className="mock-name">Klien Modern</span>
+              <span className="mock-name">Contoh Proyek</span>
             </div>
             <div className="mock-tabs">
               <button
@@ -103,11 +109,11 @@ export default function HeroShowcase() {
             <h4 className="mock-title">{current.title}</h4>
             <p className="mock-desc">{current.desc}</p>
             <div className="mock-actions">
-              <span className="mock-btn-primary">Kunjungi Website →</span>
-              <span className="mock-btn-secondary">Lihat Demo</span>
+              <span className="mock-btn-primary">Struktur Halaman</span>
+              <span className="mock-btn-secondary">Alur Kerja</span>
             </div>
 
-            {/* Mockup Stats Bar */}
+            {/* Mockup Feature Bar */}
             <div className="mock-stats">
               <div className="mock-stat-item">
                 <span className="stat-value">{current.stat1}</span>
@@ -120,15 +126,15 @@ export default function HeroShowcase() {
               </div>
               <div className="mock-stat-divider"></div>
               <div className="mock-stat-item">
-                <span className="stat-badge">⚡ PageSpeed 99</span>
-                <span className="stat-label">Google Optimized</span>
+                <span className="stat-value">{current.stat3}</span>
+                <span className="stat-label">{current.stat3Label}</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Floating Modern Badge 1: Page Speed & Performance */}
+      {/* Floating Badge 1: Optimization & SEO */}
       <div className="float-badge float-speed">
         <div className="badge-icon-wrap speed-icon">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -136,21 +142,21 @@ export default function HeroShowcase() {
           </svg>
         </div>
         <div>
-          <div className="badge-bold">Performa Cepat</div>
-          <div className="badge-sub">Skor 99/100 Google Speed</div>
+          <div className="badge-bold">Kecepatan &amp; SEO Dasar</div>
+          <div className="badge-sub">Struktur ringan &amp; ramah pencarian</div>
         </div>
       </div>
 
-      {/* Floating Modern Badge 2: Client Trust & Satisfaction */}
+      {/* Floating Badge 2: Client Ownership */}
       <div className="float-badge float-trust">
         <div className="badge-icon-wrap trust-icon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
           </svg>
         </div>
         <div>
-          <div className="badge-bold">Rating 4.9 / 5.0</div>
-          <div className="badge-sub">Dari 50+ Klien Puas</div>
+          <div className="badge-bold">Hak Milik Penuh</div>
+          <div className="badge-sub">Domain, hosting &amp; aset milik klien</div>
         </div>
       </div>
     </div>

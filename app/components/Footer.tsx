@@ -7,8 +7,8 @@ export default function Footer() {
       <div className="wrap">
         <div className="foot-cta-banner">
           <div className="foot-cta-text">
-            <h2>Siap Mengakselerasi Bisnis Anda?</h2>
-            <p>Mari diskusikan kebutuhan website dan aplikasi Anda bersama tim ahli kami.</p>
+            <h2>Siap Membahas Kebutuhan Website Anda?</h2>
+            <p>Mari diskusikan kebutuhan website dan aplikasi web Anda secara langsung.</p>
           </div>
           <Link href="/contact" className="btn btn-primary foot-cta-btn">
             Mulai Konsultasi Gratis
@@ -27,7 +27,7 @@ export default function Footer() {
               />
             </div>
             <p className="foot-desc">
-              Mitra strategis dan penyedia solusi IT terpercaya untuk pengembangan custom website, aplikasi mobile, dan layanan digital terintegrasi.
+              Jasa pembuatan website dan aplikasi web custom berbasis di Makassar—dikerjakan langsung dari tahap analisis, desain, hingga peluncuran dan pendampingan.
             </p>
             <div className="foot-socials">
               <a href="https://www.instagram.com/mydevitconsultant/" className="social-icon-link" aria-label="Instagram" target="_blank">
